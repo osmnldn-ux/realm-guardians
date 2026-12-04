@@ -1,0 +1,16 @@
+// The road forks around a lava pit and rejoins before the gate.
+{
+  "id": "wastes_01",
+  "nameKey": "level.wastes_01",
+  "region": "wastes",
+  "width": 32, "height": 18,
+  "startGold": 480, "lives": 20,
+  "seed": 303, "decorDensity": 0.2,
+  "gate": [31, 9],
+  "paths": [
+    { "id": "N", "points": [[-1,9],[10,9],[10,14],[22,14],[22,9],[31,9]] },
+    { "id": "S", "points": [[-1,9],[10,9],[10,4],[22,4],[22,9],[31,9]] }
+  ],
+  "liquids": [[14,8,5,3],[3,1,4,3],[26,13,4,3]],
+  "slots": [[5,11],[6,7],[8,12],[12,12],[12,6],[16,16],[16,2],[20,12],[20,6],[24,11],[25,6],[28,11]]
+}

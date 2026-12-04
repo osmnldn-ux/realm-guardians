@@ -1,0 +1,16 @@
+// A winding ground road plus a straight flying lane over the ice.
+{
+  "id": "citadel_01",
+  "nameKey": "level.citadel_01",
+  "region": "citadel",
+  "width": 34, "height": 19,
+  "startGold": 520, "lives": 20,
+  "seed": 404, "decorDensity": 0.24,
+  "gate": [33, 10],
+  "paths": [
+    { "id": "A", "points": [[-1,4],[9,4],[9,14],[20,14],[20,6],[28,6],[28,10],[33,10]] },
+    { "id": "F", "points": [[-1,16],[33,10]], "flying": true }
+  ],
+  "liquids": [[12,7,5,4],[23,13,6,3]],
+  "slots": [[5,6],[5,2],[11,11],[11,16],[7,10],[15,16],[18,11],[18,4],[22,9],[25,4],[26,8],[30,8],[31,12]]
+}

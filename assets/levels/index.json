@@ -1,0 +1,9 @@
+// Campaign order. Milestone (a) ships the first map of each region; (f) adds the rest.
+{
+  "levels": [
+    { "id": "meadows_01", "file": "meadows_01.json", "region": "meadows" },
+    { "id": "forest_01",  "file": "forest_01.json",  "region": "forest" },
+    { "id": "wastes_01",  "file": "wastes_01.json",  "region": "wastes" },
+    { "id": "citadel_01", "file": "citadel_01.json", "region": "citadel" }
+  ]
+}

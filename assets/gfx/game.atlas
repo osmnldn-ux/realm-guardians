@@ -1,0 +1,1188 @@
+game.png
+size: 512, 512
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+citadel/decor_crystal
+  rotate: false
+  xy: 106, 438
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+citadel/decor_frostbush
+  rotate: false
+  xy: 162, 438
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+citadel/decor_icespire
+  rotate: false
+  xy: 222, 2
+  size: 28, 44
+  orig: 28, 44
+  offset: 0, 0
+  index: -1
+citadel/decor_snowpine
+  rotate: false
+  xy: 66, 2
+  size: 32, 52
+  orig: 32, 52
+  offset: 0, 0
+  index: -1
+citadel/decor_snowrock
+  rotate: false
+  xy: 298, 438
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+citadel/ground
+  rotate: false
+  xy: 360, 2
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+citadel/ground
+  rotate: false
+  xy: 396, 2
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+citadel/ground
+  rotate: false
+  xy: 432, 2
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+citadel/ground
+  rotate: false
+  xy: 468, 2
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+citadel/liquid
+  rotate: false
+  xy: 2, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+citadel/liquid
+  rotate: false
+  xy: 38, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+citadel/liquid
+  rotate: false
+  xy: 74, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+citadel/liquid
+  rotate: false
+  xy: 110, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+citadel/liquid
+  rotate: false
+  xy: 146, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+citadel/liquid
+  rotate: false
+  xy: 182, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+citadel/liquid
+  rotate: false
+  xy: 218, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+citadel/liquid
+  rotate: false
+  xy: 254, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+citadel/liquid
+  rotate: false
+  xy: 290, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+citadel/liquid
+  rotate: false
+  xy: 326, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+citadel/liquid
+  rotate: false
+  xy: 362, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 10
+citadel/liquid
+  rotate: false
+  xy: 398, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 11
+citadel/liquid
+  rotate: false
+  xy: 434, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 12
+citadel/liquid
+  rotate: false
+  xy: 470, 78
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 13
+citadel/liquid
+  rotate: false
+  xy: 2, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 14
+citadel/liquid
+  rotate: false
+  xy: 38, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 15
+citadel/road
+  rotate: false
+  xy: 74, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+citadel/road
+  rotate: false
+  xy: 110, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+citadel/road
+  rotate: false
+  xy: 146, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+citadel/road
+  rotate: false
+  xy: 182, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+citadel/road
+  rotate: false
+  xy: 218, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+citadel/road
+  rotate: false
+  xy: 254, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+citadel/road
+  rotate: false
+  xy: 290, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+citadel/road
+  rotate: false
+  xy: 326, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+citadel/road
+  rotate: false
+  xy: 362, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+citadel/road
+  rotate: false
+  xy: 398, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+citadel/road
+  rotate: false
+  xy: 434, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 10
+citadel/road
+  rotate: false
+  xy: 470, 114
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 11
+citadel/road
+  rotate: false
+  xy: 2, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 12
+citadel/road
+  rotate: false
+  xy: 38, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 13
+citadel/road
+  rotate: false
+  xy: 74, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 14
+citadel/road
+  rotate: false
+  xy: 110, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 15
+common/gate
+  rotate: false
+  xy: 2, 2
+  size: 60, 72
+  orig: 60, 72
+  offset: 0, 0
+  index: -1
+common/pad
+  rotate: false
+  xy: 2, 438
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+common/pad_glow
+  rotate: false
+  xy: 54, 438
+  size: 48, 30
+  orig: 48, 30
+  offset: 0, 0
+  index: -1
+common/pixel
+  rotate: false
+  xy: 454, 438
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+common/spawn
+  rotate: false
+  xy: 316, 2
+  size: 40, 36
+  orig: 40, 36
+  offset: 0, 0
+  index: -1
+forest/decor_darkoak
+  rotate: false
+  xy: 138, 2
+  size: 40, 50
+  orig: 40, 50
+  offset: 0, 0
+  index: -1
+forest/decor_fern
+  rotate: false
+  xy: 190, 438
+  size: 26, 18
+  orig: 26, 18
+  offset: 0, 0
+  index: -1
+forest/decor_mossrock
+  rotate: false
+  xy: 324, 438
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+forest/decor_mushroom
+  rotate: false
+  xy: 220, 438
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+forest/decor_pine
+  rotate: false
+  xy: 102, 2
+  size: 32, 52
+  orig: 32, 52
+  offset: 0, 0
+  index: -1
+forest/ground
+  rotate: false
+  xy: 146, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+forest/ground
+  rotate: false
+  xy: 182, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+forest/ground
+  rotate: false
+  xy: 218, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+forest/ground
+  rotate: false
+  xy: 254, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+forest/liquid
+  rotate: false
+  xy: 290, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+forest/liquid
+  rotate: false
+  xy: 326, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+forest/liquid
+  rotate: false
+  xy: 362, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+forest/liquid
+  rotate: false
+  xy: 398, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+forest/liquid
+  rotate: false
+  xy: 434, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+forest/liquid
+  rotate: false
+  xy: 470, 150
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+forest/liquid
+  rotate: false
+  xy: 2, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+forest/liquid
+  rotate: false
+  xy: 38, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+forest/liquid
+  rotate: false
+  xy: 74, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+forest/liquid
+  rotate: false
+  xy: 110, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+forest/liquid
+  rotate: false
+  xy: 146, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 10
+forest/liquid
+  rotate: false
+  xy: 182, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 11
+forest/liquid
+  rotate: false
+  xy: 218, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 12
+forest/liquid
+  rotate: false
+  xy: 254, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 13
+forest/liquid
+  rotate: false
+  xy: 290, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 14
+forest/liquid
+  rotate: false
+  xy: 326, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 15
+forest/road
+  rotate: false
+  xy: 362, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+forest/road
+  rotate: false
+  xy: 398, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+forest/road
+  rotate: false
+  xy: 434, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+forest/road
+  rotate: false
+  xy: 470, 186
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+forest/road
+  rotate: false
+  xy: 2, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+forest/road
+  rotate: false
+  xy: 38, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+forest/road
+  rotate: false
+  xy: 74, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+forest/road
+  rotate: false
+  xy: 110, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+forest/road
+  rotate: false
+  xy: 146, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+forest/road
+  rotate: false
+  xy: 182, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+forest/road
+  rotate: false
+  xy: 218, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 10
+forest/road
+  rotate: false
+  xy: 254, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 11
+forest/road
+  rotate: false
+  xy: 290, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 12
+forest/road
+  rotate: false
+  xy: 326, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 13
+forest/road
+  rotate: false
+  xy: 362, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 14
+forest/road
+  rotate: false
+  xy: 398, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 15
+meadows/decor_bush
+  rotate: false
+  xy: 242, 438
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+meadows/decor_flowers
+  rotate: false
+  xy: 400, 438
+  size: 22, 14
+  orig: 22, 14
+  offset: 0, 0
+  index: -1
+meadows/decor_oak
+  rotate: false
+  xy: 182, 2
+  size: 36, 48
+  orig: 36, 48
+  offset: 0, 0
+  index: -1
+meadows/decor_rock
+  rotate: false
+  xy: 350, 438
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+meadows/decor_stump
+  rotate: false
+  xy: 376, 438
+  size: 20, 16
+  orig: 20, 16
+  offset: 0, 0
+  index: -1
+meadows/ground
+  rotate: false
+  xy: 434, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+meadows/ground
+  rotate: false
+  xy: 470, 222
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+meadows/ground
+  rotate: false
+  xy: 2, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+meadows/ground
+  rotate: false
+  xy: 38, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+meadows/liquid
+  rotate: false
+  xy: 74, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+meadows/liquid
+  rotate: false
+  xy: 110, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+meadows/liquid
+  rotate: false
+  xy: 146, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+meadows/liquid
+  rotate: false
+  xy: 182, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+meadows/liquid
+  rotate: false
+  xy: 218, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+meadows/liquid
+  rotate: false
+  xy: 254, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+meadows/liquid
+  rotate: false
+  xy: 290, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+meadows/liquid
+  rotate: false
+  xy: 326, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+meadows/liquid
+  rotate: false
+  xy: 362, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+meadows/liquid
+  rotate: false
+  xy: 398, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+meadows/liquid
+  rotate: false
+  xy: 434, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 10
+meadows/liquid
+  rotate: false
+  xy: 470, 258
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 11
+meadows/liquid
+  rotate: false
+  xy: 2, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 12
+meadows/liquid
+  rotate: false
+  xy: 38, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 13
+meadows/liquid
+  rotate: false
+  xy: 74, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 14
+meadows/liquid
+  rotate: false
+  xy: 110, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 15
+meadows/road
+  rotate: false
+  xy: 146, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+meadows/road
+  rotate: false
+  xy: 182, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+meadows/road
+  rotate: false
+  xy: 218, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+meadows/road
+  rotate: false
+  xy: 254, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+meadows/road
+  rotate: false
+  xy: 290, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+meadows/road
+  rotate: false
+  xy: 326, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+meadows/road
+  rotate: false
+  xy: 362, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+meadows/road
+  rotate: false
+  xy: 398, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+meadows/road
+  rotate: false
+  xy: 434, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+meadows/road
+  rotate: false
+  xy: 470, 294
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+meadows/road
+  rotate: false
+  xy: 2, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 10
+meadows/road
+  rotate: false
+  xy: 38, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 11
+meadows/road
+  rotate: false
+  xy: 74, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 12
+meadows/road
+  rotate: false
+  xy: 110, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 13
+meadows/road
+  rotate: false
+  xy: 146, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 14
+meadows/road
+  rotate: false
+  xy: 182, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 15
+wastes/decor_bones
+  rotate: false
+  xy: 426, 438
+  size: 24, 14
+  orig: 24, 14
+  offset: 0, 0
+  index: -1
+wastes/decor_deadtree
+  rotate: false
+  xy: 254, 2
+  size: 32, 44
+  orig: 32, 44
+  offset: 0, 0
+  index: -1
+wastes/decor_drybush
+  rotate: false
+  xy: 270, 438
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+wastes/decor_obsidian
+  rotate: false
+  xy: 134, 438
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+wastes/decor_spire
+  rotate: false
+  xy: 290, 2
+  size: 22, 44
+  orig: 22, 44
+  offset: 0, 0
+  index: -1
+wastes/ground
+  rotate: false
+  xy: 218, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+wastes/ground
+  rotate: false
+  xy: 254, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+wastes/ground
+  rotate: false
+  xy: 290, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+wastes/ground
+  rotate: false
+  xy: 326, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+wastes/liquid
+  rotate: false
+  xy: 362, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+wastes/liquid
+  rotate: false
+  xy: 398, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+wastes/liquid
+  rotate: false
+  xy: 434, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+wastes/liquid
+  rotate: false
+  xy: 470, 330
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+wastes/liquid
+  rotate: false
+  xy: 2, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+wastes/liquid
+  rotate: false
+  xy: 38, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+wastes/liquid
+  rotate: false
+  xy: 74, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+wastes/liquid
+  rotate: false
+  xy: 110, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+wastes/liquid
+  rotate: false
+  xy: 146, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+wastes/liquid
+  rotate: false
+  xy: 182, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+wastes/liquid
+  rotate: false
+  xy: 218, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 10
+wastes/liquid
+  rotate: false
+  xy: 254, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 11
+wastes/liquid
+  rotate: false
+  xy: 290, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 12
+wastes/liquid
+  rotate: false
+  xy: 326, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 13
+wastes/liquid
+  rotate: false
+  xy: 362, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 14
+wastes/liquid
+  rotate: false
+  xy: 398, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 15
+wastes/road
+  rotate: false
+  xy: 434, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 0
+wastes/road
+  rotate: false
+  xy: 470, 366
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 1
+wastes/road
+  rotate: false
+  xy: 2, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 2
+wastes/road
+  rotate: false
+  xy: 38, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 3
+wastes/road
+  rotate: false
+  xy: 74, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 4
+wastes/road
+  rotate: false
+  xy: 110, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 5
+wastes/road
+  rotate: false
+  xy: 146, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 6
+wastes/road
+  rotate: false
+  xy: 182, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 7
+wastes/road
+  rotate: false
+  xy: 218, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 8
+wastes/road
+  rotate: false
+  xy: 254, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 9
+wastes/road
+  rotate: false
+  xy: 290, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 10
+wastes/road
+  rotate: false
+  xy: 326, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 11
+wastes/road
+  rotate: false
+  xy: 362, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 12
+wastes/road
+  rotate: false
+  xy: 398, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 13
+wastes/road
+  rotate: false
+  xy: 434, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 14
+wastes/road
+  rotate: false
+  xy: 470, 402
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: 15
